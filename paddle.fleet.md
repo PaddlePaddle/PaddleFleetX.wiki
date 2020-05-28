@@ -2,11 +2,11 @@
 
 ### About RoleMaker
 
-- [x] MPISymetricRoleMaker
-- [-] UserDefinedRoleMaker
-- [x] UserDefinedCollectiveRoleMaker
-- [-] PaddleCloudRoleMaker
-- [x] GeneralRoleMaker
+- [] MPISymetricRoleMaker
+- [x] UserDefinedRoleMaker
+- [] UserDefinedCollectiveRoleMaker
+- [x] PaddleCloudRoleMaker
+- [] GeneralRoleMaker
 
 ``` python
 import paddle.fleet as fleet
